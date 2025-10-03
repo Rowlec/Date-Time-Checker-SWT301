@@ -10,6 +10,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "dotenv": "^17.2.3",
+    "openai": "^6.1.0",
     "react": "^19.1.1",
     "react-dom": "^19.1.1"
   },
@@ -18,10 +20,25 @@
     "@types/react": "^19.1.16",
     "@types/react-dom": "^19.1.9",
     "@vitejs/plugin-react": "^5.0.4",
+    "codeceptjs": "^3.7.5",
     "eslint": "^9.36.0",
     "eslint-plugin-react-hooks": "^5.2.0",
     "eslint-plugin-react-refresh": "^0.4.22",
     "globals": "^16.4.0",
+    "playwright": "^1.55.1",
     "vite": "^7.1.7"
-  }
+  },
+  "description": "This project implements the Date Time Checker (DTC) described in the provided URD, using React + Vite as a web application.",
+  "main": "eslint.config.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Rowlec/Date-Time-Checker-SWT301.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Rowlec/Date-Time-Checker-SWT301/issues"
+  },
+  "homepage": "https://github.com/Rowlec/Date-Time-Checker-SWT301#readme"
 }
