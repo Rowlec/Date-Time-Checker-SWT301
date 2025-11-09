@@ -23,9 +23,16 @@ exports.config = {
   include: {
     I: "./steps_file.js",
   },
+  plugins: {
+    // enable heal plugin so registered recipes are used when a step fails
+    heal: { enabled: true },
+  },
   ai: {
     request: async messages => {
       const Groq = require('groq-sdk')
+
+      // DEBUG: print GROQ_API_KEY at runtime to ensure dotenv was loaded
+      // console.log('DEBUG: GROQ_API_KEY length:', (process.env['GROQ_API_KEY'] || '').length)
 
       const client = new Groq({
         apiKey: process.env['GROQ_API_KEY'], // This is the default and can be omitted

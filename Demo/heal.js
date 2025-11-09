@@ -1,5 +1,9 @@
 const { heal, ai } = require('codeceptjs')
 
+// DEBUG: print presence of heal and ai helpers
+console.log('DEBUG: heal available?', !!heal)
+console.log('DEBUG: ai available?', !!ai)
+
 heal.addRecipe('ai', {
   priority: 10,
   prepare: {
@@ -26,3 +30,12 @@ heal.addRecipe('clickAndType', {
     }
   },
 })
+
+// DEBUG: log registered recipes if heal exposes them
+try {
+  if (heal && typeof heal.getRecipes === 'function') {
+    console.log('DEBUG: registered heal recipes:', heal.getRecipes().map(r => r.name))
+  }
+} catch (e) {
+  console.log('DEBUG: could not enumerate heal recipes', e && e.message)
+}
